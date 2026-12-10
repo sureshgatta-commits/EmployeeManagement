@@ -1,13 +1,38 @@
+
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
+import { HighlightDirective } from './highlight.directive';
+import {HttpClient} from '@angular/common/http';
+import { EmployeedetailsComponent } from './employeedetails/employeedetails.component';
+import { UserService } from './services/user.service';
+
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
+  imports: [CommonModule, FormsModule, HighlightDirective, EmployeedetailsComponent],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'EmployeeManagement';
-}
+  users = [];
+
+  constructor(private userService: UserService) {
+
+  
+    this.userService.getUsers().subscribe(response => {
+      console.log('Response from App component)')
+      console.log('Response from API:', response);
+    });
+  }
+
+  }
+  
+  
+
+
+
+
+   
+
