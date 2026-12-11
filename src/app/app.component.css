@@ -1,0 +1,43 @@
+
+/* Main Heading */
+h2 {
+  background-color: #351c15;
+  color: #ffb500;
+  padding: 20px;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 26px;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #ffb500;
+  padding: 15px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation Links */
+nav a {
+  color: #351c15;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 12px;
+}
+
+/* Hover Effect */
+nav a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Router Outlet Content Area */
+router-outlet {
+  display: block;
+}
+
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}

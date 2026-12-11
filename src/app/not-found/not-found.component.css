@@ -1,0 +1,28 @@
+
+.not-found {
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1 {
+  font-size: 80px;
+  color: #351c15;
+}
+
+h2 {
+  color: #ffb500;
+}
+
+p {
+  color: #555;
+}
+
+a {
+  display: inline-block;
+  background: #ffb500;
+  color: #351c15;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
